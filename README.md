@@ -324,15 +324,3 @@ El sistema implementa 12 tablas/modelos:
 Las relaciones y cardinalidades corresponden al Modelo de Dominio documentado en el ejercicio integrador.
 
 ---
-
-## 📝 Notas para el instructor
-
-- El proyecto es funcional y puede usarse para demostraciones en clase
-- Los datos semilla incluyen productos con stock crítico (audífonos, reglas) para demostrar las alertas
-- Se puede realizar el flujo completo: crear cliente → crear pedido → confirmar → preparar → despachar → entregar
-- El log de auditoría registra todas las acciones para demostrar trazabilidad
-- El diseño es responsivo y funciona en dispositivos móviles
-
----
-
-*Desarrollado como material de apoyo para el programa Tecnólogo en ADSO – SENA*
